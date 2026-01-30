@@ -1,0 +1,11 @@
+modal 
+scikit-learn
+matplotlib
+pandas
+fastapi
+seaborn
+requests
+openpyxl
+biopython
+huggingface_hub
+pydantic
